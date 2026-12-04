@@ -8,7 +8,7 @@ weight: 4
 
 <font size="5"><b>Mark Saccomano</b></font>
 
-<b>mark.saccomano@uni-paderborn.de</b>
+<b>mark.saccomano@gmail.com</b>
 <br/><br/>
 **EDUCATION**
 
